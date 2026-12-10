@@ -34,6 +34,13 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}table{border-collapse:collapse;w
 @media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer}input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--glow),var(--sun),var(--coral))}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#fff;border:4px solid var(--night);box-shadow:0 0 0 2px #fff,0 4px 14px rgba(0,0,0,.5)}input[type=range]::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--glow),var(--sun),var(--coral))}input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--night)}
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}.js .rv.in{opacity:1;transform:none}
+.vbtn{display:inline-flex;align-items:center;gap:12px;margin:-4px 0 22px;padding:6px 18px 6px 6px;border-radius:999px;border:1px solid rgba(63,208,201,.45);background:rgba(63,208,201,.1);color:var(--txt);cursor:pointer;font:inherit;text-align:left;min-height:52px;transition:background .25s,transform .25s}
+.vbtn:hover{background:rgba(63,208,201,.2);transform:translateY(-2px)}
+.vth{position:relative;width:42px;height:42px;border-radius:50%;background:#0b2a40 center/cover;flex:none}
+.vth::before{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--glow);animation:vpulse 2s ease-out infinite}
+@keyframes vpulse{from{transform:scale(.9);opacity:.9}to{transform:scale(1.35);opacity:0}}
+.vth i{position:absolute;inset:0;border-radius:50%;background:rgba(5,13,24,.45) no-repeat 56% 50%/14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M0 0l10 6-10 6z' fill='%23fff'/%3E%3C/svg%3E")}
+.vtx b{display:block;font-weight:600;font-size:15px;line-height:1.2}.vtx small{font-size:12.5px;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -146,6 +153,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px
 <section class="band planet" id="planeta">
   <div class="wrap">
     <p class="eyebrow">Capítulo 1 · El planeta</p>
+    <button class="vbtn rv" data-v="1" aria-label="Ver video del capítulo 1: El planeta"><span class="vth" style="background-image:url(media/poster1.jpg)"><i></i></span><span class="vtx"><b>Tócame para aprender más</b><small>Video · 0:41</small></span></button>
     <h2 class="rv">Nueve procesos sostienen la vida en la Tierra. <span class="grad">Siete ya pasaron la línea.</span></h2>
     <p class="lede rv">Rockström y colegas propusieron en 2009 nueve límites que marcan un «espacio operativo seguro» para la humanidad. El <i>Planetary Health Check</i> de 2025 confirmó que solo dos siguen dentro. Toca cualquier porción de la rueda, o enfoca el límite que nos ocupa.</p>
     <div class="wgrid">
@@ -185,6 +193,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px
 <section class="band chem" id="quimica">
   <div class="wrap">
     <p class="eyebrow">Capítulo 2 · La química</p>
+    <button class="vbtn rv" data-v="2" aria-label="Ver video del capítulo 2: La química"><span class="vth" style="background-image:url(media/poster2.jpg)"><i></i></span><span class="vtx"><b>Tócame para aprender más</b><small>Video · 1:09</small></span></button>
     <div class="split" style="align-items:end">
       <h2 class="rv">El mar nos hace un favor enorme, y lo paga con su química</h2>
       <p class="lede rv">El océano sigue siendo alcalino (su pH superficial oscila entre 7,9 y 8,3), pero cada molécula de CO₂ que entra le quita un poco de carbonato, el «ladrillo» con el que corales y moluscos construyen esqueletos y conchas. La señal humana del pH ya superó la variabilidad natural en toda la superficie del océano (IPCC, 2019).</p>
@@ -229,6 +238,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px
 <section class="band mapsec" id="mapa">
   <div class="wrap">
     <p class="eyebrow">Capítulo 3 · El territorio</p>
+    <button class="vbtn rv" data-v="3" aria-label="Ver video del capítulo 3: El territorio"><span class="vth" style="background-image:url(media/poster3.jpg)"><i></i></span><span class="vtx"><b>Tócame para aprender más</b><small>Video · 0:30</small></span></button>
     <div class="split" style="align-items:end">
       <h2 class="rv">Dos escenarios, <span class="grad">un mismo mar Caribe</span></h2>
       <p class="lede rv">Santa Marta reúne en pocos kilómetros una bahía con puerto, los arrecifes del Tayrona y la Ciénaga Grande. A unos 775 km al noroeste, San Andrés es la isla mayor de Seaflower, la reserva que guarda cerca del 75 % de los arrecifes del país. Acércate a cada uno.</p>
@@ -259,6 +269,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px
 <section class="band mang" id="manglares">
   <div class="wrap">
     <p class="eyebrow">Capítulo 4 · Manglares</p>
+    <button class="vbtn rv" data-v="4" aria-label="Ver video del capítulo 4: Manglares"><span class="vth" style="background-image:url(media/poster4.jpg)"><i></i></span><span class="vtx"><b>Tócame para aprender más</b><small>Video · 1:34</small></span></button>
     <div class="split">
       <div>
         <h2 class="rv">¿Escudo o fuente de acidez? <span class="grad">Las dos cosas.</span></h2>
@@ -315,6 +326,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px
 <section class="band smsec" id="santamarta">
   <div class="wrap">
     <p class="eyebrow">Capítulo 5 · Santa Marta</p>
+    <button class="vbtn rv" data-v="5" aria-label="Ver video del capítulo 5: Santa Marta"><span class="vth" style="background-image:url(media/poster5.jpg)"><i></i></span><span class="vtx"><b>Tócame para aprender más</b><small>Video · 0:24</small></span></button>
     <div class="split">
       <div>
         <h2 class="rv">Un mar que cambia de química con las estaciones</h2>
@@ -347,6 +359,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px
 <section class="band sasec" id="sanandres">
   <div class="wrap">
     <p class="eyebrow">Capítulo 6 · San Andrés</p>
+    <button class="vbtn rv" data-v="6" aria-label="Ver video del capítulo 6: San Andrés"><span class="vth" style="background-image:url(media/poster6.jpg)"><i></i></span><span class="vtx"><b>Tócame para aprender más</b><small>Video · 1:56</small></span></button>
     <div class="split" style="align-items:end">
       <h2 class="rv">En Little Reef, el coral desapareció <span class="grad">dentro de un área protegida</span></h2>
       <p class="lede rv">Little Reef es un arrecife de barrera secundario en la Reserva Seaflower, dominado por el coral cuerno de alce (<i>Acropora palmata</i>). Desliza para comparar.</p>
@@ -744,6 +757,37 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   </div>
 </section>
 <div class="rollov" id="rollov" hidden role="dialog" aria-label="Créditos en movimiento"><button class="pill noarrow close" id="rollclose">Cerrar ✕</button><div class="track" id="rolltrack"></div></div>
+<style>
+.vp{position:fixed;right:22px;bottom:22px;z-index:55;width:clamp(230px,22vw,300px);border-radius:24px;overflow:hidden;background:#02060c;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 6px rgba(63,208,201,.08);transform:translateY(20px) scale(.96);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s,width .35s}
+.vp.on{opacity:1;transform:none;pointer-events:auto}
+.vp.big{width:clamp(280px,32vw,420px)}
+.vp .bar{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 14px;background:linear-gradient(#102038,#0a1626);cursor:grab;touch-action:none;user-select:none}
+.vp .bar:active{cursor:grabbing}
+.vp .bar span{flex:1;font-size:13px;line-height:1.2;color:var(--mute)}.vp .bar b{display:block;color:var(--txt);font-weight:600;font-size:14px}
+.vp .ib{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--txt);cursor:pointer;font-size:15px;display:grid;place-items:center;flex:none}
+.vp .ib:hover{background:rgba(255,255,255,.16)}
+.vp .vbox{position:relative;aspect-ratio:9/16;max-height:72vh;background:#000}
+.vp video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+.vp .end{position:absolute;inset:0;display:grid;place-content:center;gap:10px;padding:18px;text-align:center;background:rgba(5,13,24,.82);backdrop-filter:blur(4px)}
+.vp .end[hidden]{display:none}
+.vback{position:fixed;inset:0;z-index:54;background:rgba(2,6,12,.7);backdrop-filter:blur(3px);display:none}
+@media(max-width:700px){
+ .vp{left:50%;right:auto;top:50%;bottom:auto;width:min(86vw,calc(78vh*9/16));transform:translate(-50%,-46%) scale(.96)}
+ .vp.on{transform:translate(-50%,-50%)}
+ .vp.big{width:min(86vw,calc(78vh*9/16))}
+ .vp .bar{cursor:default}
+ .vp .vbox{max-height:none}
+ .vback.on{display:block}
+ #vbig{display:none}
+}
+</style>
+<div class="vback" id="vback"></div>
+<aside class="vp" id="vp" role="dialog" aria-label="Video del capítulo" aria-hidden="true">
+  <div class="bar" id="vbar"><span><b id="vtitle">Capítulo</b>Arrástrame a donde quieras</span><button class="ib" id="vbig" aria-label="Agrandar o achicar">⤢</button><button class="ib" id="vclose" aria-label="Cerrar video">✕</button></div>
+  <div class="vbox"><video id="vvid" controls playsinline preload="metadata"></video>
+    <div class="end" id="vend" hidden><p class="hand" style="margin:0">¿Seguimos buceando?</p><button class="pill" id="vnext">Siguiente capítulo</button><button class="chip" id="vagain">Ver de nuevo</button></div>
+  </div>
+</aside>
 <footer><div class="wrap"><span style="font-family:var(--wide);color:var(--txt)">Acidificación oceánica en el Caribe colombiano</span><span>Ana Sofía Bernal y Yenith Rojas · Universidad Nacional de Colombia · 2026</span><a class="pill noarrow" href="#inicio">Volver a la superficie ↑</a></div></footer>
 <script>
 {
@@ -1213,6 +1257,32 @@ const closeRoll=()=>{rov.hidden=true;document.body.style.overflow='';$('#rollbtn
 $('#rollbtn').addEventListener('click',openRoll);$('#rollclose').addEventListener('click',closeRoll);
 rtr.addEventListener('animationend',()=>setTimeout(closeRoll,1500));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!rov.hidden)closeRoll()});
+
+/* ---------- videos flotantes por capítulo ---------- */
+const VT={1:'Capítulo 1 · El planeta',2:'Capítulo 2 · La química',3:'Capítulo 3 · El territorio',4:'Capítulo 4 · Manglares',5:'Capítulo 5 · Santa Marta',6:'Capítulo 6 · San Andrés'};
+const VS={1:'planeta',2:'quimica',3:'mapa',4:'manglares',5:'santamarta',6:'sanandres'};
+const vp=$('#vp'),vv=$('#vvid'),vend=$('#vend'),vback=$('#vback');let vCur=0,vLast=null;
+function vOpen(n,btn){
+ vCur=n;vLast=btn||vLast;vend.hidden=true;$('#vtitle').textContent=VT[n];
+ vv.poster='media/poster'+n+'.jpg';vv.src='media/cap'+n+'.mp4';
+ vp.classList.add('on');vp.setAttribute('aria-hidden','false');vback.classList.add('on');
+ const pr=vv.play();if(pr&&pr.catch)pr.catch(()=>{});
+ $('#vnext').textContent=n<6?'Siguiente: '+VT[n+1].split(' · ')[1]:'Seguir a los indicadores';
+}
+function vClose(){vv.pause();vp.classList.remove('on');vp.setAttribute('aria-hidden','true');vback.classList.remove('on');if(vLast)vLast.focus()}
+$$('.vbtn').forEach(b=>b.addEventListener('click',()=>vOpen(+b.dataset.v,b)));
+$('#vclose').addEventListener('click',vClose);vback.addEventListener('click',vClose);
+$('#vbig').addEventListener('click',()=>vp.classList.toggle('big'));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&vp.classList.contains('on'))vClose()});
+vv.addEventListener('ended',()=>{vend.hidden=false});
+$('#vagain').addEventListener('click',()=>{vend.hidden=true;vv.currentTime=0;vv.play().catch(()=>{})});
+$('#vnext').addEventListener('click',()=>{const n=vCur+1;if(n<=6){document.getElementById(VS[n]).scrollIntoView({behavior:RM?'auto':'smooth'});vOpen(n,document.querySelector('.vbtn[data-v="'+n+'"]'))}else{vClose();document.getElementById('indicadores').scrollIntoView({behavior:RM?'auto':'smooth'})}});
+(()=>{const bar=$('#vbar');let d=null;
+ bar.addEventListener('pointerdown',e=>{if(innerWidth<=700||e.target.closest('button'))return;const r=vp.getBoundingClientRect();d={x:e.clientX-r.left,y:e.clientY-r.top};bar.setPointerCapture(e.pointerId)});
+ bar.addEventListener('pointermove',e=>{if(!d)return;const w=vp.offsetWidth,h=vp.offsetHeight;vp.style.left=clamp(e.clientX-d.x,8,innerWidth-w-8)+'px';vp.style.top=clamp(e.clientY-d.y,8,innerHeight-h-8)+'px';vp.style.right='auto';vp.style.bottom='auto'});
+ const up=()=>{d=null};bar.addEventListener('pointerup',up);bar.addEventListener('pointercancel',up);
+ addEventListener('resize',()=>{if(innerWidth<=700){vp.style.left=vp.style.top=vp.style.right=vp.style.bottom=''}});
+})();
 }
 </script>
 </body></html>
